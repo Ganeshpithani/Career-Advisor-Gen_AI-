@@ -1,26 +1,41 @@
-# Career-Advisor-Gen_AI-
-Project Overview
+# Career Advisor Gen AI Chatbot
 
-This project implements a production-ready AI chatbot powered by the Google Gemini Generative AI API.
-The chatbot is designed for a specific domain (Career Advisor) and follows real-world AI engineering practices such as modular architecture, prompt engineering, conversation memory, logging, and secure API handling.
+## Project Overview
 
-The application provides structured career guidance to users and supports multi-turn conversations while maintaining context.
+This project implements a production-ready AI chatbot powered by the **Google Gemini Generative AI API**.
 
-The system is deployed using Streamlit for the UI and can be deployed on AWS EC2 for public access.
+The chatbot is designed for the **Career Advisor domain** and provides structured career guidance to users. It follows real-world AI engineering practices such as:
 
-##Features
-Domain-specific Career Advisor chatbot
-Powered by Google Gemini GenAI API
-Multi-turn conversation memory
-Structured AI responses
-Advanced prompt engineering
-Logging and error handling
-Secure API key management using environment variables
-Interactive chat UI using Streamlit
-Cloud deployment using AWS EC2
-Modular and clean architecture
+- Modular architecture
+- Prompt engineering
+- Conversation memory
+- Logging
+- Secure API handling
 
-##System Architecture
+The application supports **multi-turn conversations**, meaning the chatbot remembers previous messages and maintains context while interacting with the user.
+
+The user interface is built using **Streamlit**, and the application can be deployed on **AWS EC2** for public access.
+
+---
+
+## Features
+
+- Domain-specific Career Advisor chatbot
+- Powered by Google Gemini GenAI API
+- Multi-turn conversation memory
+- Structured AI responses
+- Advanced prompt engineering
+- Logging and error handling
+- Secure API key management using environment variables
+- Interactive chat UI using Streamlit
+- Cloud deployment using AWS EC2
+- Modular and clean architecture
+
+---
+
+## System Architecture
+
+```
 User
  ↓
 Streamlit UI
@@ -34,9 +49,13 @@ Gemini API
 Response Processing
  ↓
 UI Rendering
+```
 
+---
 
-##Project Structure
+## Project Structure
+
+```
 Gen_AI_Bot
 │
 ├── app.py
@@ -47,49 +66,102 @@ Gen_AI_Bot
 ├── requirements.txt
 ├── .env
 └── README.md
+```
 
-##Technologies Used
-Python
-Google Gemini Generative AI API
-Streamlit
-Python Dotenv
-Logging module
-AWS EC2 (for deployment)
+### File Description
 
-##Installation and Setup
-###Clone the Repository
+**app.py**  
+Main application file that runs the Streamlit interface and manages user interaction.
+
+**gemini_service.py**  
+Handles communication with the Google Gemini API.
+
+**prompt_manager.py**  
+Responsible for prompt engineering and structuring prompts sent to the LLM.
+
+**memory_manager.py**  
+Stores and retrieves conversation history for multi-turn chat.
+
+**logger_config.py**  
+Configures application logging for debugging and monitoring.
+
+**requirements.txt**  
+Contains all required Python dependencies.
+
+**.env**  
+Stores secure environment variables such as API keys.
+
+---
+
+## Technologies Used
+
+- Python
+- Google Gemini Generative AI API
+- Streamlit
+- Python Dotenv
+- Python Logging Module
+- AWS EC2 (Deployment)
+
+---
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```
 git clone https://github.com/yourusername/gemini-career-chatbot.git
 cd gemini-career-chatbot
+```
 
-#Install Required Packages
+### 2. Install Required Packages
+
+```
 pip install -r requirements.txt
+```
 
-##Configure Environment Variables
-Create a .env file in the root folder.
+---
+
+## Configure Environment Variables
+
+Create a `.env` file in the root folder.
 
 Example:
 
+```
 GEMINI_API_KEY=your_api_key_here
+```
 
-You can obtain the API key from Google AI Studio.
+You can obtain the API key from **Google AI Studio**.
 
-##Run the Application
+---
+
+## Run the Application
 
 Start the Streamlit server.
+
+```
 streamlit run app.py
+```
 
 Open your browser and go to:
 
+```
 http://localhost:8501
+```
 
-##Example Interaction
+---
 
-User Question:
+## Example Interaction
 
+### User Question
+
+```
 How can I become a data analyst?
+```
 
-Chatbot Response:
+### Chatbot Response
 
+```
 Career Overview:
 A Data Analyst collects and analyzes data to help organizations make decisions.
 
@@ -99,52 +171,67 @@ SQL
 Data Visualization
 
 Next Steps:
-1 Learn Python
-2 Practice SQL queries
-3 Work on real data projects
+1. Learn Python
+2. Practice SQL queries
+3. Work on real data projects
+```
 
-##Logging
+---
+
+## Logging
 
 The system logs important events including:
 
-User queries
-Gemini API calls
-System errors
+- User queries
+- Gemini API calls
+- System errors
 
 Logs are stored in:
 
+```
 chatbot.log
+```
 
 Example log entry:
 
+```
 INFO - Gemini API response received
+```
 
+---
 
-##Deployment on AWS EC2
+## Deployment on AWS EC2
 
 Steps to deploy:
 
-Launch an EC2 instance
-Install Python and dependencies
-Upload the project code
-Configure environment variables
-Run the Streamlit application
+1. Launch an AWS EC2 instance
+2. Install Python and dependencies
+3. Upload the project code
+4. Configure environment variables
+5. Run the Streamlit application
 
-Public access example:
+Example public access URL:
 
+```
 http://EC2_PUBLIC_IP:8501
+```
 
-##Future Improvements
+---
+
+## Future Improvements
 
 Possible enhancements include:
 
-Implement RAG (Retrieval-Augmented Generation)
-Add vector database integration
-Implement user authentication
-Containerize the application using Docker
-Improve UI design
+- Implement RAG (Retrieval-Augmented Generation)
+- Add vector database integration
+- Implement user authentication
+- Containerize the application using Docker
+- Improve UI design
 
-##Author
+---
 
-Ganesh
+## Author
+
+**Ganesh**
+
 Student | Learning AI, Python, and Data Science
