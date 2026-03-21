@@ -1,5 +1,4 @@
 # Career-Advisor-Gen_AI-
-Building a Production-Ready Domain-Specific Chatbot using Gemini GenAI API
 Project Overview
 
 This project implements a production-ready AI chatbot powered by the Google Gemini Generative AI API.
@@ -9,7 +8,7 @@ The application provides structured career guidance to users and supports multi-
 
 The system is deployed using Streamlit for the UI and can be deployed on AWS EC2 for public access.
 
-Features
+##Features
 Domain-specific Career Advisor chatbot
 Powered by Google Gemini GenAI API
 Multi-turn conversation memory
@@ -20,103 +19,97 @@ Secure API key management using environment variables
 Interactive chat UI using Streamlit
 Cloud deployment using AWS EC2
 Modular and clean architecture
-Project Architecture
+
+##System Architecture
 User
-  ↓
+ ↓
 Streamlit UI
-  ↓
+ ↓
 Backend Layer
-  ↓
+ ↓
 Prompt Engineering Module
-  ↓
+ ↓
 Gemini API
-  ↓
+ ↓
 Response Processing
-  ↓
+ ↓
 UI Rendering
-Project Structure
+
+
+##Project Structure
 Gen_AI_Bot
 │
-├── app.py                 # Streamlit UI
-├── gemini_service.py      # Gemini API integration
-├── prompt_manager.py      # Prompt engineering module
-├── memory_manager.py      # Conversation memory management
-├── logger_config.py       # Logging configuration
-├── requirements.txt       # Project dependencies
-├── .env                   # Environment variables (API key)
-└── README.md              # Project documentation
-Technologies Used
+├── app.py
+├── gemini_service.py
+├── prompt_manager.py
+├── memory_manager.py
+├── logger_config.py
+├── requirements.txt
+├── .env
+└── README.md
+
+##Technologies Used
 Python
-Google Gemini GenAI API
+Google Gemini Generative AI API
 Streamlit
-dotenv
+Python Dotenv
 Logging module
-AWS EC2 (Deployment)
-Installation and Setup
-Step 1: Clone the Repository
+AWS EC2 (for deployment)
+
+##Installation and Setup
+###Clone the Repository
 git clone https://github.com/yourusername/gemini-career-chatbot.git
 cd gemini-career-chatbot
-Step 2: Install Dependencies
-pip install -r requirements.txt
-Step 3: Add Gemini API Key
 
-Create a .env file in the project root.
+#Install Required Packages
+pip install -r requirements.txt
+
+##Configure Environment Variables
+Create a .env file in the root folder.
 
 Example:
 
 GEMINI_API_KEY=your_api_key_here
 
-You can generate an API key from Google AI Studio.
+You can obtain the API key from Google AI Studio.
 
-Step 4: Run the Application
+##Run the Application
 
-Start the Streamlit server:
-
+Start the Streamlit server.
 streamlit run app.py
 
-The chatbot will open in your browser:
+Open your browser and go to:
 
 http://localhost:8501
-Example Interaction
 
-User:
+##Example Interaction
 
-How can I become a data scientist?
+User Question:
+
+How can I become a data analyst?
 
 Chatbot Response:
 
 Career Overview:
-A Data Scientist analyzes large datasets to extract insights and build predictive models.
+A Data Analyst collects and analyzes data to help organizations make decisions.
 
 Required Skills:
-• Python
-• Statistics
-• Machine Learning
+Python
+SQL
+Data Visualization
 
 Next Steps:
-1. Learn Python programming
-2. Study statistics and probability
-3. Practice machine learning projects
-Deployment on AWS EC2
+1 Learn Python
+2 Practice SQL queries
+3 Work on real data projects
 
-Steps:
+##Logging
 
-Launch an EC2 instance
-Install Python and dependencies
-Upload the project code
-Configure environment variables
-Run the Streamlit server
-
-Example public access:
-
-http://<EC2_PUBLIC_IP>:8501
-Logging
-
-The application logs important events such as:
+The system logs important events including:
 
 User queries
-API calls
-Errors
+Gemini API calls
+System errors
 
 Logs are stored in:
 
@@ -124,31 +117,34 @@ chatbot.log
 
 Example log entry:
 
-2026-03-08 19:10:02 - INFO - Gemini API response received
-Prompt Engineering Strategy
+INFO - Gemini API response received
 
-The chatbot uses structured prompts to ensure consistent responses.
 
-Prompt includes:
+##Deployment on AWS EC2
 
-Role definition
-Domain restriction
-Conversation history
-Structured response format
+Steps to deploy:
 
-This improves response quality and reliability.
+Launch an EC2 instance
+Install Python and dependencies
+Upload the project code
+Configure environment variables
+Run the Streamlit application
 
-Future Improvements
+Public access example:
 
-Possible enhancements:
+http://EC2_PUBLIC_IP:8501
 
-Add vector database for knowledge retrieval
+##Future Improvements
+
+Possible enhancements include:
+
 Implement RAG (Retrieval-Augmented Generation)
-Add authentication system
-Deploy using Docker
-Add chat export feature
-Author
+Add vector database integration
+Implement user authentication
+Containerize the application using Docker
+Improve UI design
+
+##Author
 
 Ganesh
-
-Student | AI & Data Science Enthusiast
+Student | Learning AI, Python, and Data Science
